@@ -20,5 +20,3 @@ More about me, my CV, and project write-ups at **[leonardoachaboiano.com](https:
 - Website: [leonardoachaboiano.com](https://leonardoachaboiano.com)
 - LinkedIn: [leonardo-acha-boiano](https://www.linkedin.com/in/leonardo-acha-boiano)
 - Email: [leonardoacha@hotmail.com](mailto:leonardoacha@hotmail.com)
-
-<!-- profile readme -->
