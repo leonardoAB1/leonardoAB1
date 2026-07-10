@@ -2,7 +2,7 @@
 
 Mechatronics engineer based in Basel, Switzerland. I work on robotic systems at cryoWrite AG and build across the whole stack: mechanical design, embedded firmware, control systems, and the software and AI tooling around them.
 
-More about me, my CV, and project write-ups at **[leonardoachaboiano.com](https://leonardoachaboiano.com)**.
+More about me, my CV, and project write-ups at **[leonardoachaboiano.com](https://leonardoachaboiano.com)**!
 
 ## Selected work
 
